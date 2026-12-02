@@ -69,6 +69,7 @@ The App's database and its photo, image, and song files are stored in Supabase's
 ## 5. Advertising
 
 - The App shows ads through Google AdMob. In the UK, the EEA, and similar regions, we ask for your consent before ads (Google's consent screen)
+- On iOS, we ask users 18 and older for tracking permission (App Tracking Transparency). Personalized ads are shown only to those who allow it; others are shown only non-personalized ads
 - Personalized ads use your device's advertising identifier and similar data. You can limit the use of the advertising identifier in your device settings
 - We never use your diary text, conversations, or feelings status for advertising
 - We do not show ads while you write your diary, during conversations, on the support services screen, or right after you open the App
@@ -108,7 +109,7 @@ The App is for people aged 13 and older. Children under 13 may not use it. We ch
 - The categories of information we collect are in Section 1, the purposes in Section 2, and the recipients in Section 4
 - We do not sell your personal information for money
 - The use of your device's advertising identifier and similar data by our ad provider (Google AdMob) for personalized ads may count as "sharing" (sharing for cross-context behavioral advertising) under the CCPA. You can opt out ("Do Not Sell or Share My Personal Information") as follows
-  - iOS: the App does not ask for tracking permission (App Tracking Transparency), so your device's advertising identifier (IDFA) is not passed to ad providers. You can also stop apps from asking to track you in Settings → Privacy & Security → Tracking
+  - iOS: if you choose "Ask App Not to Track" when asked for tracking permission (App Tracking Transparency), your device's advertising identifier (IDFA) is not passed to ad providers and only non-personalized ads are shown. You can also turn it off later in Settings → Privacy & Security → Tracking
   - Android: you can delete your advertising ID in your device's Settings → Google → Ads (the wording differs by device)
   - Email support@naminol.com with "Do Not Sell or Share", and we will handle your request
   - The App does not have an in-app setting for this
@@ -135,3 +136,4 @@ support@naminol.com
 If we change this policy, we will let you know in the App or on this page.
 
 Effective date: November 1, 2026
+Last updated: December 2, 2026
